@@ -1,4 +1,4 @@
-# Hi 👋 I'm Pranali Zagade
+# Hi, I'm Pranali Zagade
 
 ### Software Developer | AI Integration | Full-Stack Java | Python
 
