@@ -1,81 +1,118 @@
 # Hi, I'm Pranali Zagade
 
-### Software Developer | AI Integration | Full-Stack Java | Python
+**Software Developer | AI/ML | Generative AI | Full-Stack Development**
 
-🎓 Final-year Artificial Intelligence & Data Science Engineering student passionate about building real-world software applications with AI integration.
+I'm a final-year Artificial Intelligence and Data Science engineering student interested in software development and building applications with AI integration.
 
-💻 Interested in Software Development, Full-Stack Java Development, Python Development, AI/ML and REST API development.
+I enjoy working across the development stack, from building backend services and REST APIs to experimenting with machine learning models, RAG pipelines and AI-powered applications.
 
----
-
-## 🚀 What I Work With
-
-### 💻 Programming
-Java • Python • C++ • JavaScript
-
-### 🌐 Full-Stack Development
-React.js • HTML • CSS • Tailwind CSS
-
-### ⚙️ Backend Development
-Java • Spring Boot • Flask • REST APIs • JWT • Spring Security
-
-### 🗄️ Databases
-MySQL • PostgreSQL
-
-### 🤖 AI & Data Science
-Python • Pandas • NumPy • Scikit-learn • TensorFlow
-
-### 🛠️ Tools & Platforms
-Git • GitHub • Postman • AWS • VS Code
+Currently exploring Agentic AI, Computer Vision, Deep Learning and scalable backend development.
 
 ---
 
-## ⭐ Featured Projects
+## Technical Skills
 
-### 🔹 EventVerse
-Full-stack event management platform built with Java and Spring Boot.
+**Languages:** Java, Python, C++, JavaScript
 
-**Tech:** Java • Spring Boot • Spring Security • JWT • MySQL • REST APIs
+**Frontend:** React.js, HTML, CSS, Bootstrap, Tailwind CSS, Framer Motion
 
-### 🔹 AIFitX
-AI-powered personalized diet and fitness recommendation platform.
+**Backend:** Spring Boot, Flask, FastAPI, Node.js, REST APIs, JWT, Spring Security
 
-**Tech:** React.js • Flask • Python • AI/ML • REST API
+**AI & Machine Learning:** PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, Pandas, NumPy, Matplotlib
 
-### 🔹 Food Waste Prediction
-Machine learning system designed to predict food requirements and help reduce food waste.
+**Generative AI:** LangChain, LangGraph, RAG, Agentic AI, LLMs, Groq API, Embeddings, Semantic Search
 
-**Tech:** Python • Pandas • NumPy • Scikit-learn • Machine Learning
+**Databases:** MySQL, PostgreSQL, Neo4j, ChromaDB
 
-### 🔹 AI Teacher Assistant
-AI-based academic assistant developed as part of a research project.
-
-**Tech:** Python • AI/ML • NLP
+**Cloud & Tools:** AWS (S3, KMS), Git, GitHub, Postman, Docker, VS Code, Jupyter Notebook, TensorBoard, Google Colab, Supabase, Vercel
 
 ---
 
-## 🏆 Achievements
+## Projects
 
-- 🥉 Research Paper — ICRTAIDS 2025
-- 🏆 Google Girl Hackathon Cohort
-- 🎓 Lila Poonawala Scholarship
-- ☁️ AWS Cloud Training
+### RoadLens
+An end-to-end computer vision pipeline covering automated image collection, object annotation, custom CNN training and dataset auditing.
+
+- Automated image collection using Playwright.
+- Zero-shot annotation using Grounding DINO.
+- Trained a custom CNN using PyTorch.
+- Used TensorBoard for experiment tracking.
+- Built an LLM-powered RAG-based dataset auditor.
+
+**Technologies:** Python, PyTorch, OpenCV, Grounding DINO, Playwright, TensorBoard
+
+### Nova – Agentic RAG System
+An Agentic AI project focused on intelligent retrieval and context-aware question answering using LLMs.
+
+**Technologies:** Python, LangChain, LangGraph, Groq, FastAPI
+
+### EcoRAG – Document Intelligence
+A document intelligence application using RAG to retrieve relevant information from documents and generate context-aware responses.
+
+**Technologies:** Python, LangChain, Groq, ChromaDB, FastAPI
+
+### Intelligent Enterprise Manufacturing System
+A final-year project exploring knowledge graph-based information management and intelligent retrieval for enterprise manufacturing systems.
+
+**Technologies:** Python, Neo4j, Knowledge Graphs, RAG
+
+### EventVerse AI
+A full-stack event management application developed using Java and Spring Boot, with secure authentication and REST API integration.
+
+**Technologies:** Java, Spring Boot, Spring Security, JWT, MySQL
+
+### AIFitX
+An AI-based diet and fitness recommendation application featuring personalized nutrition recommendations, BMI/BMR calculations and an interactive dashboard.
+
+**Technologies:** Python, Flask, React.js, Pandas, REST APIs
+
+### AI Teacher Assistant
+An academic assistance application developed during my internship, featuring academic task management, timetable functionality and RAG-based assistance.
+
+**Technologies:** Python, Flask, MySQL, RAG
+
+### Secure File Vault
+A cloud-based file security project using encryption and AWS services for secure file storage.
+
+**Technologies:** Python, AWS S3, AWS KMS, AES-256
 
 ---
 
-## 💡 Areas of Interest
+## Experience
 
-- Software Development & Backend Engineering
-- Full-Stack Java Development
-- AI-Integrated Software Applications
-- Python Development
-- REST API & Web Application Development
-- AI/ML Applications
+- **Augle AI** – AI/ML Engineering Intern
+- **Cravita Technologies** – Junior Software Engineer Intern
+- **ScanAI** – Associate Software Development Engineer Trainee
+- **Saiket Systems** – Python Developer Intern
+
+---
+
+## Achievements
+
+- Research Paper – ICRTAIDS 2025
+- Google Girl Hackathon Cohort
+- Lila Poonawala Scholarship
+- AWS Foundation Training – IIT Kanpur
+- Persistent Systems Scholarship Training
 
 ---
 
 ## 🤝 Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/pranalizagade/)
+I'm always interested in collaborating on interesting software development and AI/ML projects.
 
-[GitHub](https://github.com/pranalizagade)
+<p>
+  <a href="https://www.linkedin.com/in/pranalizagade/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/pranalizagade">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:pranalizagade2005@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+*Always learning, building and experimenting with new technologies.*
