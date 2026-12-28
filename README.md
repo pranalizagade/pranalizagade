@@ -1,103 +1,121 @@
 # Hi, I'm Pranali Zagade
 
-**Software Developer | AI/ML | Generative AI | Full-Stack Development**
+**Software Developer | AI/ML Engineer | Generative AI | Full-Stack Developer**
 
-I'm a final-year Artificial Intelligence and Data Science engineering student interested in software development and building applications with AI integration.
+I'm a final-year B.E. Artificial Intelligence and Data Science student interested in building practical software applications and exploring how AI can solve real-world problems.
 
-I enjoy working across the development stack, from building backend services and REST APIs to experimenting with machine learning models, RAG pipelines and AI-powered applications.
-
-Currently exploring Agentic AI, Computer Vision, Deep Learning and scalable backend development.
+I work with Java, Python, Spring Boot, React.js and AI/ML technologies. My recent work includes Agentic AI, RAG systems, computer vision and full-stack application development.
 
 ---
+
+## Quick Navigation
+
+- [About Me](#about-me)
+- [Technical Skills](#technical-skills)
+- [Featured Projects](#featured-projects)
+- [Experience](#experience)
+- [Achievements](#achievements)
+- [Connect](#lets-connect)
+
+## About Me
+
+- Currently pursuing B.E. in Artificial Intelligence and Data Science.
+- Interested in Software Development, Backend Engineering and AI/ML.
+- Enjoy building end-to-end applications and experimenting with new technologies.
+- Currently exploring Agentic AI, RAG and Computer Vision.
 
 ## Technical Skills
 
-**Languages:** Java, Python, C++, JavaScript
+| Category | Technologies |
+|---|---|
+| Languages | Java, Python, C++, JavaScript |
+| Frontend | React.js, HTML, CSS, Bootstrap, Tailwind CSS, Framer Motion |
+| Backend | Spring Boot, Flask, FastAPI, Node.js, REST APIs, JWT, Spring Security |
+| Machine Learning | Scikit-learn, TensorFlow, Keras, PyTorch |
+| Data Science | Pandas, NumPy, Matplotlib, Seaborn |
+| Computer Vision | OpenCV, Grounding DINO, CNN, Object Detection |
+| Generative AI | LangChain, LangGraph, Groq, RAG, LLMs, Agentic AI |
+| Databases | MySQL, PostgreSQL, Neo4j, ChromaDB |
+| Cloud | AWS S3, AWS KMS |
+| Tools | Git, GitHub, Postman, VS Code, PyCharm, Jupyter, Android Studio, TensorBoard, Google Colab, Docker |
 
-**Frontend:** React.js, HTML, CSS, Bootstrap, Tailwind CSS, Framer Motion
+## Featured Projects
 
-**Backend:** Spring Boot, Flask, FastAPI, Node.js, REST APIs, JWT, Spring Security
+### 1. RoadLens — Computer Vision Pipeline
 
-**AI & Machine Learning:** PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, Pandas, NumPy, Matplotlib
-
-**Generative AI:** LangChain, LangGraph, RAG, Agentic AI, LLMs, Groq API, Embeddings, Semantic Search
-
-**Databases:** MySQL, PostgreSQL, Neo4j, ChromaDB
-
-**Cloud & Tools:** AWS (S3, KMS), Git, GitHub, Postman, Docker, VS Code, Jupyter Notebook, TensorBoard, Google Colab, Supabase, Vercel
-
----
-
-## Projects
-
-### RoadLens
-An end-to-end computer vision pipeline covering automated image collection, object annotation, custom CNN training and dataset auditing.
+An end-to-end computer vision pipeline covering automated data collection, object annotation, custom model training and dataset auditing.
 
 - Automated image collection using Playwright.
-- Zero-shot annotation using Grounding DINO.
-- Trained a custom CNN using PyTorch.
-- Used TensorBoard for experiment tracking.
-- Built an LLM-powered RAG-based dataset auditor.
+- Object annotation using Grounding DINO.
+- Custom CNN training using PyTorch.
+- Experiment tracking with TensorBoard.
+- LLM-powered RAG-based dataset auditor.
 
-**Technologies:** Python, PyTorch, OpenCV, Grounding DINO, Playwright, TensorBoard
+**Stack:** Python, PyTorch, OpenCV, Grounding DINO, Playwright, TensorBoard
 
-### Nova – Agentic RAG System
-An Agentic AI project focused on intelligent retrieval and context-aware question answering using LLMs.
+### 2. Nova — Agentic RAG System
 
-**Technologies:** Python, LangChain, LangGraph, Groq, FastAPI
+An Agentic AI application focused on intelligent retrieval and context-aware question answering.
 
-### EcoRAG – Document Intelligence
-A document intelligence application using RAG to retrieve relevant information from documents and generate context-aware responses.
+**Stack:** Python, LangChain, LangGraph, Groq, FastAPI
 
-**Technologies:** Python, LangChain, Groq, ChromaDB, FastAPI
+### 3. EcoRAG — Document Intelligence
 
-### Intelligent Enterprise Manufacturing System
-A final-year project exploring knowledge graph-based information management and intelligent retrieval for enterprise manufacturing systems.
+A document intelligence application that uses RAG, embeddings and semantic retrieval to generate context-aware responses.
 
-**Technologies:** Python, Neo4j, Knowledge Graphs, RAG
+**Stack:** Python, LangChain, Groq, ChromaDB, FastAPI
 
-### EventVerse AI
-A full-stack event management application developed using Java and Spring Boot, with secure authentication and REST API integration.
+### 4. IEMS — Intelligent Enterprise Manufacturing System
 
-**Technologies:** Java, Spring Boot, Spring Security, JWT, MySQL
+A final-year engineering project exploring Knowledge Graphs and intelligent information retrieval for enterprise manufacturing systems.
 
-### AIFitX
-An AI-based diet and fitness recommendation application featuring personalized nutrition recommendations, BMI/BMR calculations and an interactive dashboard.
+**Stack:** Python, Neo4j, Knowledge Graphs, RAG
 
-**Technologies:** Python, Flask, React.js, Pandas, REST APIs
+### 5. EventVerse AI — Full-Stack Event Management
 
-### AI Teacher Assistant
-An academic assistance application developed during my internship, featuring academic task management, timetable functionality and RAG-based assistance.
+A full-stack event management application with backend services, authentication and database integration.
 
-**Technologies:** Python, Flask, MySQL, RAG
+**Stack:** Java, Spring Boot, Spring Security, JWT, MySQL
 
-### Secure File Vault
-A cloud-based file security project using encryption and AWS services for secure file storage.
+### 6. AIFitX — AI-Based Diet & Fitness Recommendation
 
-**Technologies:** Python, AWS S3, AWS KMS, AES-256
+An AI-powered application offering personalized diet recommendations, BMI/BMR calculations and interactive visualizations.
+
+**Stack:** Python, Flask, React.js, Pandas, REST APIs
+
+### Other Projects
+
+- **AI Teacher Assistant:** Academic task management and AI-powered assistance using Python, Flask, MySQL and RAG.
+- **Secure File Vault:** Secure cloud file storage using Python, AWS S3, AWS KMS and AES-256 encryption.
+
 
 ---
 
 ## Experience
 
-- **Augle AI** – AI/ML Engineering Intern
-- **Cravita Technologies** – Junior Software Engineer Intern
-- **ScanAI** – Associate Software Development Engineer Trainee
-- **Saiket Systems** – Python Developer Intern
+**Cravita Technologies — Junior Software Engineer Intern**
+- Developed backend functionality using Python and Flask for an AI-powered Teacher Assistant application.
+
+**ScanAI — Associate Software Development Engineer Trainee**
+- Worked on React.js frontend components for healthcare applications.
+
+**Saiket Systems — Python Developer Intern**
+- Worked on Python development and programming fundamentals.
 
 ---
 
 ## Achievements
 
-- Research Paper – ICRTAIDS 2025
+- Research Paper Publication — ICRTAIDS 2025
 - Google Girl Hackathon Cohort
 - Lila Poonawala Scholarship
-- AWS Foundation Training – IIT Kanpur
+- AWS Foundation Training
 - Persistent Systems Scholarship Training
 
 ---
 
-## 🤝 Let's Connect
+
+## Let's Connect
 
 I'm always interested in collaborating on interesting software development and AI/ML projects.
 
@@ -115,4 +133,6 @@ I'm always interested in collaborating on interesting software development and A
 
 ---
 
-*Always learning, building and experimenting with new technologies.*
+<p align="center">
+  Thanks for visiting my profile!
+</p>
